@@ -1,0 +1,130 @@
+.pd-hero {
+  height: 80vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pd-hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.pd-hero h1 {
+  position: relative;
+  color: #fff;
+  font-size: 72px;
+  font-weight: 700;
+  z-index: 2;
+}
+
+.pd-container {
+  width: 75%;
+  background: #fff;
+  margin: 0 100px 0 200px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  /* border: 1px solid green; */
+}
+.pd-tabs {
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  position: relative;
+  z-index: 2;
+  background-color: #ddd;
+  text-align: center;
+  margin: -40px 0 0px 0px;
+  padding: 0 40px;
+  /* border: 2px solid yellow; */
+}
+
+.pd-tabs button {
+  background: transparent;
+  border: none;
+  font-size: 1rem;
+  color: #555;
+  cursor: pointer;
+}
+
+.pd-tabs .active {
+  color: #df6951;
+  text-decoration: underline;
+}
+
+/* RESPONSIVE BREAKPOINTS */
+
+@media (max-width: 992px) {
+  .pd-hero h1 {
+    font-size: 50px;
+  }
+
+  .pd-container {
+    width: 85%;
+    margin: 0 auto;
+  }
+
+  .pd-tabs {
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .pd-hero {
+    height: 60vh;
+  }
+
+  .pd-hero h1 {
+    font-size: 38px;
+  }
+
+  .pd-container {
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  .pd-tabs {
+    height: auto;
+    padding: 10px 20px;
+    gap: 10px;
+  }
+
+  .pd-tabs button {
+    font-size: 0.9rem;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .pd-hero {
+    height: 80vh;
+    margin-top: -140px;
+  }
+
+  .pd-hero h1 {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  .pd-container {
+    width: 95%;
+    margin: 0 auto;
+  }
+
+  .pd-tabs {
+    flex-direction: column;
+    height: auto;
+    margin-top: -20px;
+    padding: 15px;
+    gap: 8px;
+  }
+
+  .pd-tabs button {
+    font-size: 0.85rem;
+  }
+}

@@ -1,0 +1,310 @@
+.gal-wrapper {
+  display: flex;
+  gap: 40px;
+  margin: 40px;
+}
+.gal-left-section {
+  width: 65%;
+  /* border: 1px solid black; */
+}
+
+.gal-top {
+  display: flex;
+  gap: 20px;
+}
+
+.gal-col-small {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 40%;
+}
+
+.gal-small {
+  width: 100%;
+  height: 150px;
+  border-radius: 10px;
+  object-fit: cover;
+  transition: 0.25s;
+}
+
+.gal-col-big {
+  width: 50%;
+}
+
+.gal-big {
+  width: 100%;
+  height: 100%;
+  border-radius: 14px;
+  object-fit: cover;
+  transition: 0.3s;
+}
+
+.gal-row2 {
+  display: flex;
+  gap: 20px;
+  margin: 25px 0;
+}
+
+.gal-row2 img {
+  width: 60%;
+  height: 250px;
+  border-radius: 12px;
+  object-fit: cover;
+  transition: 0.25s;
+}
+.gal-row2 .g5{
+  width: 30%;
+}
+.gal-col-landscap{
+  width: 93%;
+}
+.gal-pagination {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.gal-pagination span {
+  margin: 0 8px;
+  font-size: 20px;
+  color: #6b6b6b;
+  cursor: pointer;
+}
+
+.gal-page:hover {
+  color: #df6951;
+}
+
+.gal-grass{
+  margin-left: -40px;
+  margin-bottom: -40px;
+}
+.gal-sidebar {
+  height: 750px;
+  width: 35%;
+  background:#A0A0A0;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 8px 30px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.gal-sidebar h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-family: "Volkhov", serif;
+}
+
+.gal-sidebar input,
+.gal-sidebar select,
+.gal-sidebar textarea {
+  width: 100%;
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.gal-sidebar textarea {
+  height: 100px;
+  resize: none;
+}
+.gbtn{
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-left: 65px;
+}
+.gal-btn {
+  padding: 14px;
+  background: #df6951;
+  border: none;
+  color: #fff;
+  border-radius: 8px;
+  font-size: 15px;
+  margin-top: 5px;
+  cursor: pointer;
+  
+}
+
+.gal-luggage {
+  width: 360px;
+  position: absolute;
+  bottom: -360px;
+  right: 40px;
+  opacity: 0.9;
+}
+
+@media (max-width: 992px) {
+
+  .gal-wrapper {
+    flex-direction: column;
+    margin: 20px;
+    gap: 30px;
+  }
+
+  .gal-left-section,
+  .gal-sidebar {
+    width: 100%;
+  }
+
+  .gal-top {
+    gap: 15px;
+  }
+
+  .gal-small {
+    height: 200px;
+  }
+
+  .gal-big {
+    height: 640px;
+    object-fit: fill;
+  }
+
+
+  .gal-row2 img {
+    height: 220px;
+  }
+
+  .gbtn {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .gal-luggage {
+    width: 280px;
+    right: 20px;
+    bottom: -300px;
+  }
+}
+
+
+/* ========== 768px (Tablets) ========== */
+@media (max-width: 768px) {
+
+  .gal-wrapper {
+    margin: 15px;
+  }
+
+  .gal-left-section {
+    width: 100%;
+  }
+
+  .gal-top {
+    flex-direction: column;
+  }
+
+  .gal-col-small,
+  .gal-col-big {
+    width: 100%;
+  }
+
+  .gal-small {
+    height: 140px;
+  }
+
+  .gal-big {
+    height: 250px;
+  }
+
+  .gal-row2 {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .gal-row2 img,
+  .gal-row2 .g5 {
+    width: 100%;
+    height: 200px;
+  }
+
+  .gal-sidebar {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+  }
+
+  .gal-luggage {
+    width: 240px;
+    right: 10px;
+    bottom: -250px;
+  }
+}
+
+
+/* ========== 480px (Mobile phones) ========== */
+@media (max-width: 480px) {
+
+  .gal-wrapper {
+    margin: 10px;
+    gap: 20px;
+  }
+
+  .gal-left-section {
+    width: 100%;
+  }
+
+  .gal-top {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .gal-small {
+    height: 300px;
+  }
+
+  .gal-big {
+    height: 400px;
+    object-fit: fill;
+  }
+
+  .gal-row2 {
+    flex-direction: column;
+    gap: 10px;
+    height: 400px;
+  }
+
+  .gal-row2 img,
+  .gal-row2 .g5 {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+  .gal-col-landscap .g6{
+    width: 100%;
+    height: 200px;
+   
+  }
+  .gal-pagination span {
+    font-size: 16px;
+  }
+
+  .gal-sidebar {
+    width: 100%;
+    padding: 18px;
+    height: auto;
+  }
+
+  .gbtn {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .gal-btn {
+    width: 100%;
+  }
+
+  .gal-luggage {
+    width: 180px;
+    right: 0;
+    bottom: 800px;
+    margin-right: 5px;
+  }
+
+  .gal-grass {
+    margin-left: 0;
+    width: 100%;
+  }
+}

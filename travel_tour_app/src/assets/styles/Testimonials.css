@@ -1,0 +1,155 @@
+/* ===== TESTIMONIALS SECTION ===== */
+.testimonials-section {
+  position: relative;
+  background-color: #f7f7f8;
+  padding: 120px 60px 140px 60px;
+  overflow: hidden;
+  border: none;
+}
+
+/* ===== MAIN CONTENT ===== */
+.testimonials-inner {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.tag {
+  color: #df6951;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.testimonials-title {
+  color: #112b66;
+  font-size: 32px;
+  margin: 10px 0 40px;
+  font-weight: 700;
+}
+
+/* ===== TESTIMONIAL CARD ===== */
+.testimonial-card {
+  background: #ffffff;
+  border-radius: 12px;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 100px 40px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 5;
+}
+
+/* Avatar Circle */
+.avatar-wrap {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: -60px auto 20px;
+  border: 4px solid #ffffff;
+}
+
+.avatar-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Text */
+.quote {
+  color: #444444;
+  font-style: italic;
+  line-height: 26px;
+  font-size: 15px;
+}
+
+.author {
+  margin-top: 20px;
+  color: #666666;
+  font-size: 14px;
+}
+
+/* ===== ARROW BUTTONS (optional) ===== */
+.arrow-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #df6951;
+  color: #fff;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.arrow-btn:hover {
+  background-color: #f8961e;
+}
+
+/* ===================================================== */
+/*                   RESPONSIVE DESIGN                   */
+/* ===================================================== */
+
+/* ===== TABLET (≤992px) ===== */
+@media (max-width: 992px) {
+  .testimonials-section {
+    padding: 100px 40px 120px 40px;
+    background-position: left bottom, right 40px top 30px;
+    background-size: 300px auto, 320px auto;
+  }
+
+  .testimonials-title {
+    font-size: 28px;
+  }
+
+  .testimonial-card {
+    padding: 50px 30px;
+  }
+}
+
+/* ===== MOBILE (≤768px) ===== */
+@media (max-width: 768px) {
+  .testimonials-section {
+    padding: 80px 30px 100px 30px;
+    background-position: left bottom, right -40px top 40px;
+    background-size: 220px auto, 240px auto;
+  }
+
+  .testimonials-title {
+    font-size: 24px;
+  }
+
+  .quote {
+    font-size: 14px;
+  }
+
+  .avatar-wrap {
+    width: 70px;
+    height: 70px;
+    margin: -50px auto 15px;
+  }
+}
+
+/* ===== SMALL MOBILE (≤480px) ===== */
+@media (max-width: 480px) {
+  .testimonials-section {
+    padding: 60px 20px 80px 20px;
+    background-position: left bottom, right -60px top 20px;
+    background-size: 160px auto, 180px auto;
+  }
+
+  .testimonials-title {
+    font-size: 20px;
+  }
+
+  .quote {
+    font-size: 13px;
+    line-height: 22px;
+  }
+
+  .author {
+    font-size: 13px;
+  }
+}

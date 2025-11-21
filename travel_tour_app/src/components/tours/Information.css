@@ -1,0 +1,310 @@
+.info-main {
+  width: 90%;
+  display: flex;
+  gap: 60px;
+ padding-top: 20px;
+  margin-left: 30px;
+}
+
+.info-left {
+  width: 60%;
+}
+
+.info-left h2 {
+  font-size: 30px;
+  font-family: "Volkhov";
+}
+
+.info-price {
+  display: flex;
+  gap: 50px;
+}
+
+.info-price span {
+  font-size: 30px;
+  color: #df6951;
+  font-weight: 700;
+}
+
+.info-price p {
+  font-size: 30px;
+  color: #7D7D7D;
+  ;
+}
+
+.info-desc {
+  margin-top: 15px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.info-details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.info-details p {
+  margin: 8px 0;
+  font-size: 15px;
+  display: flex;
+  flex-direction: row;
+  gap: 100px;
+}
+
+.info-details strong {
+  color: #df6951;
+}
+
+.info-main h3 {
+  font-family: volkhov;
+  font-weight: 700;
+  font-size: 50px;
+}
+
+.info-main text {
+  font-family: poppins;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.info-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  margin-top: 10px;
+
+}
+
+.info-gallery img {
+  width: 200px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  z-index: 2;
+}
+
+.info-sidebar {
+  width: 35%;
+  height: 650px;
+  background: #A0A0A0;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.info-sidebar h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.info-sidebar input,
+.info-sidebar textarea,
+.info-sidebar select {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.infobtn {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-left: 65px;
+}
+
+.info-btn {
+  padding: 14px;
+  background: #df6951;
+  border: none;
+  color: #fff;
+  border-radius: 8px;
+  font-size: 15px;
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+.info-luggage {
+  position: absolute;
+  right: -60px;
+  bottom: -400px;
+  width: 300px;
+}
+
+
+@media (max-width: 992px) {
+
+  .info-main {
+    flex-direction: column;
+    margin-left: 0;
+    width: 95%;
+    gap: 40px;
+  }
+
+  .info-left,
+  .info-sidebar {
+    width: 100%;
+  }
+
+  .info-left h2 {
+    font-size: 26px;
+  }
+
+  .info-main h3 {
+    font-size: 38px;
+  }
+
+  .info-gallery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .info-gallery img {
+    width: 100%;
+    height: 240px;
+  }
+
+  .infobtn {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .info-luggage {
+    width: 300px;
+    right: 20px;
+    bottom: -250px;
+  }
+}
+
+/* ---------- 768px (Tablets) ---------- */
+@media (max-width: 768px) {
+
+  .info-main {
+    flex-direction: column;
+    padding: 10px;
+    margin-left: 0;
+    gap: 30px;
+  }
+
+  .info-left h2 {
+    font-size: 24px;
+  }
+
+  .info-price {
+    gap: 30px;
+  }
+
+  .info-price span,
+  .info-price p {
+    font-size: 24px;
+  }
+
+  .info-details p {
+    gap: 60px;
+    font-size: 14px;
+  }
+
+  .info-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .info-gallery img {
+    width: 100%;
+    height: 130px;
+  }
+
+  .info-sidebar {
+    width: 100%;
+    height: auto;
+  }
+
+  .infobtn {
+    margin-left: 0;
+  }
+
+  .info-luggage {
+    width: 260px;
+    right: 10px;
+    bottom: -200px;
+  }
+}
+
+/* ---------- 480px (Mobile) ---------- */
+@media (max-width: 480px) {
+
+  .info-main {
+    flex-direction: column;
+    padding: 5px;
+    margin-left: 0;
+    gap: 20px;
+  }
+
+  .info-left {
+    width: 100%;
+  }
+
+  .info-left h2 {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .info-main h3 {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  .info-price {
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+  }
+
+  .info-price span,
+  .info-price p {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .info-details p {
+    flex-direction: column;
+    gap: 5px;
+    font-size: 14px;
+  }
+
+  .info-gallery {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 10px;
+  }
+
+  .info-gallery img {
+    width: 100%;
+    height: 350px;
+  }
+
+  .info-sidebar {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .infobtn {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .info-btn {
+    width: 100%;
+  }
+
+  .info-luggage {
+    width: 200px;
+    bottom: -150px;
+    right: 0;
+  }
+}

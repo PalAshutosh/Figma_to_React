@@ -1,0 +1,215 @@
+.popular-tours {
+  padding: 100px 0;
+  background: #fff;
+  text-align: center;
+}
+
+.tag {
+  color: #df6951;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.popular-text h2 {
+  font-size: 35px;
+  color: #112b66;
+  margin-bottom: 15px;
+}
+
+.popular-text p {
+  color: #555;
+  font-size: 16px;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  line-height: 1.6;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.stat {
+  text-align: center;
+}
+
+.circle {
+  width: 100px;
+  height: 100px;
+  border: 6px solid #df6951;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 700;
+  color: #112b66;
+  margin: 0 auto 10px;
+}
+
+.packages {
+  padding: 100px 0;
+  background: #f9fbff;
+  text-align: center;
+}
+
+.packages h2 {
+  color: #112b66;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.packages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.package-card {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.package-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+/* .package-card:hover img {
+  transform: scale(1.1);
+} */
+
+.package-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+  color: white;
+  text-align: left;
+}
+
+.package-overlay h4 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.package-overlay p {
+  font-size: 14px;
+  color: #f8961e;
+  margin-top: 4px;
+}
+
+
+/*  max-width: 992px */
+@media (max-width: 992px) {
+  .popular-tours {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .popular-text h2 {
+    font-size: 32px;
+  }
+
+  .circle {
+    width: 90px;
+    height: 90px;
+    font-size: 16px;
+  }
+
+  .packages h2 {
+    font-size: 30px;
+  }
+
+  .packages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+  }
+}
+
+
+/*  max-width: 768px */
+@media (max-width: 768px) {
+  .popular-tours {
+    padding: 70px 0;
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .popular-text h2 {
+    font-size: 28px;
+  }
+
+  .popular-text p {
+    font-size: 15px;
+  }
+
+  .stats {
+    gap: 40px;
+  }
+
+  .circle {
+    width: 80px;
+    height: 80px;
+    border-width: 5px;
+    font-size: 14px;
+  }
+
+  .packages {
+    padding: 70px 0;
+  }
+
+  .packages h2 {
+    font-size: 26px;
+  }
+
+  .packages-grid {
+    gap: 15px;
+  }
+}
+
+
+/*  max-width: 480px */
+@media (max-width: 480px) {
+  .popular-text h2 {
+    font-size: 24px;
+  }
+
+  .popular-text p {
+    font-size: 14px;
+    margin-bottom: 30px;
+  }
+
+  .circle {
+    width: 70px;
+    height: 70px;
+    font-size: 13px;
+    border-width: 4px;
+  }
+
+  .stats {
+    gap: 25px;
+  }
+
+  .packages h2 {
+    font-size: 22px;
+  }
+
+  .package-overlay h4 {
+    font-size: 16px;
+  }
+
+  .package-overlay p {
+    font-size: 13px;
+  }
+}

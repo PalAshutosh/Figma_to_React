@@ -1,0 +1,165 @@
+.resort {
+  padding: 100px 80px;
+  background: #f9fbff;
+  box-sizing: border-box;
+}
+.resort-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+.resort-content {
+  flex: 1;
+}
+.resort-content h3 {
+  color: #df6951;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+.resort-content h2 {
+  font-size: 36px;
+  color: #023e8a;
+  margin: 15px 0 20px;
+  line-height: 46px;
+  font-weight: 700;
+}
+.resort-content p {
+  color: #555555;
+  font-size: 17px;
+  margin-bottom: 20px;
+  line-height: 26px;
+  max-width: 550px;
+}
+
+.resort-content ul {
+  list-style: none;
+  margin-bottom: 25px;
+  padding: 0;
+}
+
+.resort-content ul li {
+  margin: 10px 0;
+  font-size: 16px;
+  color: #444444;
+  line-height: 24px;
+  position: relative;
+  padding-left: 20px;
+}
+
+.resort-content ul li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #df6951;
+  font-weight: bold;
+}
+
+.resort-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.resort-image img {
+  width: 420px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.resort-image img:hover {
+  transform: scale(1.02);
+}
+
+@media (max-width: 992px) {
+  .resort {
+    padding: 80px 60px;
+  }
+
+  .resort-container {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 40px;
+  }
+  .resort-content h2 {
+    font-size: 30px;
+    line-height: 40px;
+  }
+
+  .resort-content p {
+    font-size: 16px;
+    line-height: 25px;
+    max-width: 100%;
+  }
+
+  .resort-content ul {
+    display: inline-block;
+    text-align: left;
+  }
+  .resort-image img {
+    width: 380px;
+  }
+}
+
+/* ===== MOBILE (≤768px) ===== */
+@media (max-width: 768px) {
+  .resort {
+    padding: 60px 40px;
+  }
+
+  .resort-container {
+    gap: 30px;
+  }
+
+  .resort-content h2 {
+    font-size: 26px;
+    line-height: 34px;
+  }
+
+  .resort-content p {
+    font-size: 15px;
+    line-height: 24px;
+  }
+
+  .resort-content ul li {
+    font-size: 15px;
+    line-height: 22px;
+  }
+
+  .resort-image img {
+    width: 320px;
+  }
+}
+
+/* ===== SMALL MOBILE (≤480px) ===== */
+@media (max-width: 480px) {
+  .resort {
+    padding: 40px 25px;
+  }
+
+  .resort-content h3 {
+    font-size: 14px;
+  }
+
+  .resort-content h2 {
+    font-size: 22px;
+    line-height: 30px;
+  }
+
+  .resort-content p {
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  .resort-content ul li {
+    font-size: 14px;
+  }
+
+  .resort-image img {
+    width: 260px;
+    border-radius: 15px;
+  }
+}

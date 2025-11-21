@@ -1,0 +1,276 @@
+.tourplan-wrapper {
+  width: 90%;
+  gap: 60px;
+  padding: 10px;
+  margin-left: 30px;
+  margin-top: 10px;
+}
+
+.tourplan-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #112b66;
+  font-family: volkhov;
+}
+
+.sub-container {
+  display: flex;
+  gap: 60px;
+}
+
+.tourplan-container {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+
+}
+
+.tourplan-item {
+  display: flex;
+  gap: 20px;
+  padding-bottom: 20px;
+  border-left: 2px solid #ddd;
+  position: relative;
+  z-index: 2;
+}
+
+.tourplan-day-box {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(180deg, #fff, #f6f8fc);
+  border-radius: 12px;
+  border: 2px solid rgba(2, 62, 138, 0.08);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  font-weight: 700;
+  color: #df6951;
+  box-shadow: 0 6px 16px rgba(17, 43, 102, 0.07);
+  /* margin-left: -32px; */
+}
+
+.tourplan-content {
+  width: 500px;
+}
+
+.tourplan-content h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #112b66;
+}
+
+.tourplan-desc {
+  font-size: 15px;
+  color: #444;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.tourplan-list {
+  padding-left: 18px;
+  margin: 0;
+}
+
+.tourplan-list li {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 6px;
+}
+
+.tp-sidebar {
+  width: 35%;
+  height: 700px;
+  background: #A0A0A0;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.tp-sidebar h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.tp-sidebar input,
+.tp-sidebar textarea,
+.tp-sidebar select {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.tpbtn {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-left: 65px;
+}
+
+.tp-btn {
+  padding: 14px;
+  background: #df6951;
+  border: none;
+  color: #fff;
+  border-radius: 8px;
+  font-size: 15px;
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+.tp-luggage {
+  position: absolute;
+  right: -20px;
+  bottom: -360px;
+  width: 500px;
+}
+@media (max-width: 992px) {
+
+  .sub-container {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .tourplan-wrapper {
+    margin-left: 0;
+    width: 95%;
+  }
+
+  .tourplan-content {
+    width: 100%;
+  }
+
+  .tp-sidebar {
+    width: 100%;
+    height: auto;
+  }
+
+  .tpbtn {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .tp-luggage {
+    width: 350px;
+    right: 10px;
+    bottom: -260px;
+  }
+}
+
+
+/* ========== 768px (Tablets) ========== */
+@media (max-width: 768px) {
+
+  .tourplan-wrapper {
+    width: 95%;
+    margin-left: 0;
+  }
+
+  .tourplan-title {
+    font-size: 24px;
+  }
+
+  .tourplan-item {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .tourplan-day-box {
+    width: 50px;
+    height: 50px;
+    font-size: 18px;
+  }
+
+  .tourplan-content {
+    width: 100%;
+  }
+
+  .tourplan-content h3 {
+    font-size: 18px;
+  }
+
+  .tourplan-desc,
+  .tourplan-list li {
+    font-size: 14px;
+  }
+
+  .tp-sidebar {
+    width: 100%;
+    height: auto;
+  }
+
+  .tp-luggage {
+    width: 300px;
+    right: 5px;
+    bottom: -220px;
+  }
+}
+
+
+/* ========== 480px (Mobile) ========== */
+@media (max-width: 480px) {
+
+  .tourplan-wrapper {
+    width: 95%;
+    margin-left: 0;
+    padding: 5px;
+  }
+
+  .tourplan-title {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .tourplan-item {
+    flex-direction: column;
+    gap: 12px;
+    padding-left: 10px;
+  }
+
+  .tourplan-day-box {
+    width: 45px;
+    height: 45px;
+    font-size: 16px;
+  }
+
+  .tourplan-content h3 {
+    font-size: 16px;
+  }
+
+  .tourplan-desc {
+    font-size: 14px;
+  }
+
+  .tourplan-list li {
+    font-size: 14px;
+  }
+
+  .tp-sidebar {
+    width: 100%;
+    padding: 18px;
+  }
+
+  .tpbtn {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .tp-btn {
+    width: 100%;
+  }
+
+  .tp-luggage {
+    width: 220px;
+    bottom: -150px;
+    right: 0;
+  }
+}
